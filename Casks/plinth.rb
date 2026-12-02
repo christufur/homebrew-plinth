@@ -1,9 +1,9 @@
 cask "plinth" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "a0143025cde5941a4b8c1369dd39b0d6329f5c86346665eed0bb5fb1d9ae4f05",
-         intel: "6992e68c12b4395ff670ddf89f0c297fd13b180bbb9e999fa163ade8a28588b5"
+  version "0.1.1"
+  sha256 arm:   "d458c4727190eec79704eb06603679a4ea9bcc150542343f1a765e31f67b3e82",
+         intel: "38155824aaf443f10b1bae0c1ed675c5565c5e33ce131ca024b6b04645f78e53"
 
   url "https://github.com/christufur/plinth/releases/download/v#{version}/plinth_#{version}_#{arch}.dmg"
   name "plinth"
